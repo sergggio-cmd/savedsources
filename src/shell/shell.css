@@ -1,0 +1,68 @@
+/* AppContainer's <main> defaults to surface/background. Each page picks its canvas surface via
+   `surface` in src/prototype.config.jsx. */
+#main-content:has(.canvas[data-surface='background']) {
+  background: var(--surface-background);
+}
+
+#main-content:has(.canvas[data-surface='foreground']) {
+  background: var(--surface-foreground);
+}
+
+/* Canvas area inside AppContainer. */
+.canvas {
+  /* viewport minus header (64), footer (40) and the container's 24px padding top/bottom */
+  min-height: calc(100vh - 64px - 40px - 48px);
+  box-sizing: border-box;
+  /* the container already adds 24px above, so only the sides and bottom pad here */
+  padding: 0 var(--space-24, 24px) var(--space-24, 24px);
+}
+
+/*
+ * Header search: the container package sets the <input> to position: relative,
+ * which paints it over the DS Search's absolutely-positioned magnifier icon.
+ * Lift the icon above the input (clicks still fall through to the input).
+ */
+#site-search span:has(+ [data-ds-search]) {
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Side nav items: 2px more left padding than the container default (8px). */
+nav[aria-label='Site navigation'] [data-ds-dropdown] li {
+  padding-left: calc(var(--space-8) + 2px);
+}
+
+nav[aria-label='Site navigation'] [data-ds-dropdown] li > svg {
+  flex-shrink: 0;
+}
+
+/*
+ * DS tooltips are pure CSS and show instantly (display: none -> flex on hover/focus). The
+ * animation starts when the tooltip is first displayed, so its delay is a hover delay:
+ * hidden for 200ms, then a quick fade in.
+ */
+@keyframes tooltip-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+[data-ds-component='Tooltip'] > [data-pointpos] {
+  animation: tooltip-in 100ms ease-out 200ms backwards;
+}
+
+/* Side navigation section titles follow the Figma Navigation / Section Indicator
+   (DJP Frame Refactor, node 36:21049): subheader-xsmall in the subtle content colour,
+   8px above and 4px below. */
+nav[aria-label='Site navigation'] legend {
+  padding: var(--space-8) var(--space-8) var(--space-4);
+  color: var(--content-subtle);
+  font-family: var(--type-subheader-xsmall-family);
+  font-size: var(--type-subheader-xsmall-size);
+  font-weight: var(--type-subheader-xsmall-weight);
+  line-height: var(--type-subheader-xsmall-line-height);
+  letter-spacing: var(--type-subheader-xsmall-letter-spacing);
+}

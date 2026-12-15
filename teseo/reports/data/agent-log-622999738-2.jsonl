@@ -1,0 +1,101 @@
+{"ev":"task","text":"You follow The Financial Times, but it isn't shown at first. Find its latest headline and open it. | Abre el sitio web en una ventana nueva | Minimizar | Finali","resumed":true,"t":"2026-12-14T13:32:59.180Z"}
+{"ev":"click-avoided-overlay","kind":"btn","arg":"/more saved sources|all saved sources/i","t":"2026-12-14T13:32:59.205Z"}
+{"ev":"site-step","label":"You follow The Financial Times, but it isn't shown","kind":"btn","arg":"/more saved sources|all saved sources/i","ok":true,"t":"2026-12-14T13:33:00.065Z"}
+{"ev":"click-avoided-overlay","kind":"item","arg":"/The Financial Times/","t":"2026-12-14T13:33:02.408Z"}
+{"ev":"site-step","label":"You follow The Financial Times, but it isn't shown","kind":"item","arg":"/The Financial Times/","ok":true,"t":"2026-12-14T13:33:03.416Z"}
+{"ev":"click-avoided-overlay","kind":"link","arg":"/Consumer sentiment/","t":"2026-12-14T13:33:05.148Z"}
+{"ev":"site-step","label":"You follow The Financial Times, but it isn't shown","kind":"link","arg":"/Consumer sentiment/","ok":true,"t":"2026-12-14T13:33:05.919Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/article/ft/consumer-sentiment-improves-for-a-third-straight-month/","t":"2026-12-14T13:33:07.633Z"}
+{"ev":"task-finished","t":"2026-12-14T13:33:13.492Z"}
+{"ev":"task","text":"You want to see more recent headlines from The Economist than the panel shows right now. Go to where you'd expect to find them. | Por favor, comparte tus pensam","resumed":false,"t":"2026-12-14T13:33:13.687Z"}
+{"ev":"click-avoided-overlay","kind":"btn","arg":"/View more from The Economist/","t":"2026-12-14T13:33:18.009Z"}
+{"ev":"site-step","label":"You want to see more recent headlines from The Eco","kind":"btn","arg":"/View more from The Economist/","ok":true,"t":"2026-12-14T13:33:18.931Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/source/economist/","t":"2026-12-14T13:33:20.639Z"}
+{"ev":"task-finished","t":"2026-12-14T13:33:26.493Z"}
+{"ev":"scale","q":"Overall, how easy or difficult were these two tasks with this version? | 1 | 2 |","picked":4,"t":"2026-12-14T13:33:27.320Z"}
+{"ev":"scale","q":"It was easy to scan the headlines from my sources. | 1 | 2 | 3 | 4 | 5 | Strongl","picked":4,"t":"2026-12-14T13:33:30.920Z"}
+{"ev":"scale","q":"It was easy to move between my sources. | 1 | 2 | 3 | 4 | 5 | Strongly disagree ","picked":4,"t":"2026-12-14T13:33:34.518Z"}
+{"ev":"open","q":"What, if anything, was confusing or missing in this version? | Omitir ","t":"2026-12-14T13:33:38.727Z"}
+{"ev":"choice","q":"Which version made it easiest to scan your sources' headlines? | Version A | Ver","picked":"Version B","t":"2026-12-14T13:33:42.330Z"}
+{"ev":"choice","q":"Which version made it easiest to find and switch between sources? | Version A | ","picked":"Version B","t":"2026-12-14T13:33:45.935Z"}
+{"ev":"choice","q":"Overall, which version would you prefer on your homepage? | Version A | Version ","picked":"Version B","t":"2026-12-14T13:33:49.545Z"}
+{"ev":"open","q":"What made you choose that version? What would make it even better? | C","t":"2026-12-14T13:33:53.752Z"}
+{"ev":"info","text":"Changing the order of your sources | Your most important source right now is Blo","t":"2026-12-14T13:33:56.600Z"}
+{"ev":"task","text":"Starting from the My Saved Sources panel on your homepage, move Bloomberg to the top of your sources, then save your change. | Por favor, comparte tus pensamien","resumed":false,"t":"2026-12-14T13:33:59.569Z"}
+{"ev":"click-avoided-overlay","kind":"btn","arg":"/Module menu/","t":"2026-12-14T13:34:03.926Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"btn","arg":"/Module menu/","ok":true,"t":"2026-12-14T13:34:04.998Z"}
+{"ev":"click-avoided-overlay","kind":"item","arg":"/Reorder sources/","t":"2026-12-14T13:34:06.725Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"item","arg":"/Reorder sources/","ok":true,"t":"2026-12-14T13:34:07.413Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"drag","intercepted":true,"firstRow":"BBloomberg","ok":true,"t":"2026-12-14T13:34:10.715Z"}
+{"ev":"click-avoided-overlay","kind":"save","arg":"undefined","t":"2026-12-14T13:34:10.739Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"save","arg":"undefined","ok":true,"t":"2026-12-14T13:34:11.786Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/order-saved/bloomberg/?only=a&size=wide&reorder=r2&list=bloomberg,wsj,reuters,nyt,guardian,le-","t":"2026-12-14T13:34:13.502Z"}
+{"ev":"task-finished","t":"2026-12-14T13:34:19.367Z"}
+{"ev":"scale","q":"How easy or difficult was it to reorder your sources this way? | 1 | 2 | 3 | 4 |","picked":4,"t":"2026-12-14T13:34:20.187Z"}
+{"ev":"scale","q":"I felt in control of where my source ended up. | 1 | 2 | 3 | 4 | 5 | Strongly di","picked":4,"t":"2026-12-14T13:34:23.782Z"}
+{"ev":"open","q":"What, if anything, was confusing or missing with this way of reorderin","t":"2026-12-14T13:34:27.988Z"}
+{"ev":"task","text":"Starting from the My Saved Sources panel on your homepage, move Bloomberg to the top of your sources, then save your change. | Por favor, comparte tus pensamien","resumed":false,"t":"2026-12-14T13:34:30.922Z"}
+{"ev":"click-avoided-overlay","kind":"btn","arg":"/Module menu/","t":"2026-12-14T13:34:35.277Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"btn","arg":"/Module menu/","ok":true,"t":"2026-12-14T13:34:36.483Z"}
+{"ev":"click-avoided-overlay","kind":"item","arg":"/Reorder sources/","t":"2026-12-14T13:34:38.209Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"item","arg":"/Reorder sources/","ok":true,"t":"2026-12-14T13:34:38.829Z"}
+{"ev":"click-avoided-overlay","kind":"btn","arg":"/Move Bloomberg up/","t":"2026-12-14T13:34:40.552Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"btn","arg":"/Move Bloomberg up/","ok":true,"t":"2026-12-14T13:34:41.217Z"}
+{"ev":"click-avoided-overlay","kind":"btn","arg":"/Move Bloomberg up/","t":"2026-12-14T13:34:42.943Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"btn","arg":"/Move Bloomberg up/","ok":true,"t":"2026-12-14T13:34:43.551Z"}
+{"ev":"click-avoided-overlay","kind":"btn","arg":"/Move Bloomberg up/","t":"2026-12-14T13:34:45.273Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"btn","arg":"/Move Bloomberg up/","ok":true,"t":"2026-12-14T13:34:46.051Z"}
+{"ev":"click-avoided-overlay","kind":"btn","arg":"/Move Bloomberg up/","t":"2026-12-14T13:34:47.776Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"btn","arg":"/Move Bloomberg up/","ok":true,"t":"2026-12-14T13:34:48.364Z"}
+{"ev":"click-avoided-overlay","kind":"save","arg":"undefined","t":"2026-12-14T13:34:50.091Z"}
+{"ev":"site-step","label":"Starting from the My Saved Sources panel on your h","kind":"save","arg":"undefined","ok":true,"t":"2026-12-14T13:34:51.205Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/order-saved/bloomberg/?only=a&size=wide&reorder=r3&list=bloomberg,wsj,reuters,nyt,guardian,le-","t":"2026-12-14T13:34:52.919Z"}
+{"ev":"task-finished","t":"2026-12-14T13:34:58.755Z"}
+{"ev":"scale","q":"How easy or difficult was it to reorder your sources this way? | 1 | 2 | 3 | 4 |","picked":4,"t":"2026-12-14T13:34:59.581Z"}
+{"ev":"scale","q":"I felt in control of where my source ended up. | 1 | 2 | 3 | 4 | 5 | Strongly di","picked":4,"t":"2026-12-14T13:35:03.185Z"}
+{"ev":"open","q":"What, if anything, was confusing or missing with this way of reorderin","t":"2026-12-14T13:35:07.398Z"}
+{"ev":"choice","q":"Which way of reordering felt more natural to you? | Up and down arrows | Drag an","picked":"Up and down arrows","t":"2026-12-14T13:35:10.988Z"}
+{"ev":"open","q":"Why? Can you think of a situation where you'd want the other way? | Co","t":"2026-12-14T13:35:15.198Z"}
+{"ev":"info","text":"How much detail per headline | Next, you'll see two ways of showing headlines in","t":"2026-12-14T13:35:18.053Z"}
+{"ev":"task","text":"Look through your sources and find a recent article about a semiconductor company's quarterly earnings. When you find the one you'd want to read, open it. | Por","resumed":false,"t":"2026-12-14T13:35:21.014Z"}
+{"ev":"click-avoided-overlay","kind":"link","arg":"/Apex Semiconductor/","t":"2026-12-14T13:35:25.343Z"}
+{"ev":"site-step","label":"Look through your sources and find a recent articl","kind":"link","arg":"/Apex Semiconductor/","ok":true,"t":"2026-12-14T13:35:25.966Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/article/reuters/apex-semiconductor-posts-record-quarterly-earnings-as-data-center-demand-surge","t":"2026-12-14T13:35:27.676Z"}
+{"ev":"task-finished","t":"2026-12-14T13:35:33.540Z"}
+{"ev":"scale","q":"How easy or difficult was it to decide which article to open with this version? ","picked":4,"t":"2026-12-14T13:35:34.367Z"}
+{"ev":"task","text":"Look through your sources and find a recent article about a semiconductor company's quarterly earnings. When you find the one you'd want to read, open it. | Por","resumed":false,"t":"2026-12-14T13:35:37.380Z"}
+{"ev":"click-avoided-overlay","kind":"link","arg":"/Apex Semiconductor/","t":"2026-12-14T13:35:41.727Z"}
+{"ev":"site-step","label":"Look through your sources and find a recent articl","kind":"link","arg":"/Apex Semiconductor/","ok":true,"t":"2026-12-14T13:35:42.440Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/article/reuters/apex-semiconductor-posts-record-quarterly-earnings-as-data-center-demand-surge","t":"2026-12-14T13:35:44.150Z"}
+{"ev":"task-finished","t":"2026-12-14T13:35:49.978Z"}
+{"ev":"scale","q":"How easy or difficult was it to decide which article to open with this version? ","picked":4,"t":"2026-12-14T13:35:50.811Z"}
+{"ev":"choice","q":"Which version would you rather have as the default? | More content per headline ","picked":"I'd want to be able to switch","t":"2026-12-14T13:35:54.415Z"}
+{"ev":"open","q":"What helped you most in deciding whether to open an article? Was anyth","t":"2026-12-14T13:35:58.626Z"}
+{"ev":"info","text":"The full My Saved Sources page | So far you've used the panel on the homepage. N","t":"2026-12-14T13:36:01.474Z"}
+{"ev":"task","text":"Get a quick picture of what's new across your sources. Then open the full list of recent articles from Le Monde and open its second-most-recent article. | Por f","resumed":false,"t":"2026-12-14T13:36:04.418Z"}
+{"ev":"click-avoided-overlay","kind":"navitem","arg":"/Le Monde/","t":"2026-12-14T13:36:08.750Z"}
+{"ev":"site-step","label":"Get a quick picture of what's new across your sour","kind":"navitem","arg":"/Le Monde/","ok":true,"t":"2026-12-14T13:36:09.401Z"}
+{"ev":"click-avoided-overlay","kind":"link2","arg":"/French industry orders/","t":"2026-12-14T13:36:11.126Z"}
+{"ev":"site-step","label":"Get a quick picture of what's new across your sour","kind":"link2","arg":"/French industry orders/","ok":true,"t":"2026-12-14T13:36:11.983Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/article/le-monde/french-industry-orders-rebound-after-three-months-of-decline/","t":"2026-12-14T13:36:13.696Z"}
+{"ev":"task-finished","t":"2026-12-14T13:36:19.543Z"}
+{"ev":"scale","q":"Overall, how easy or difficult was that task with this page? | 1 | 2 | 3 | 4 | 5","picked":4,"t":"2026-12-14T13:36:20.367Z"}
+{"ev":"scale","q":"This page gave me a good overview of all my sources. | 1 | 2 | 3 | 4 | 5 | Stron","picked":4,"t":"2026-12-14T13:36:23.960Z"}
+{"ev":"scale","q":"It was easy to go deeper into one source. | 1 | 2 | 3 | 4 | 5 | Strongly disagre","picked":4,"t":"2026-12-14T13:36:27.568Z"}
+{"ev":"open","q":"What, if anything, was confusing or missing on this page? | Omitir | C","t":"2026-12-14T13:36:31.770Z"}
+{"ev":"task","text":"Get a quick picture of what's new across your sources. Then open the full list of recent articles from The Guardian and open its second-most-recent article. | P","resumed":false,"t":"2026-12-14T13:36:34.781Z"}
+{"ev":"click-avoided-overlay","kind":"btn","arg":"/See all from The Guardian/","t":"2026-12-14T13:36:39.818Z"}
+{"ev":"site-step","label":"Get a quick picture of what's new across your sour","kind":"btn","arg":"/See all from The Guardian/","ok":true,"t":"2026-12-14T13:36:40.662Z"}
+{"ev":"click-avoided-overlay","kind":"link2","arg":"/UK ministers/","t":"2026-12-14T13:36:42.380Z"}
+{"ev":"site-step","label":"Get a quick picture of what's new across your sour","kind":"link2","arg":"/UK ministers/","ok":true,"t":"2026-12-14T13:36:43.064Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/article/guardian/uk-ministers-weigh-energy-bill-relief-this-winter/","t":"2026-12-14T13:36:44.777Z"}
+{"ev":"task-finished","t":"2026-12-14T13:36:50.620Z"}
+{"ev":"scale","q":"Overall, how easy or difficult was that task with this page? | 1 | 2 | 3 | 4 | 5","picked":4,"t":"2026-12-14T13:36:51.445Z"}
+{"ev":"scale","q":"This page gave me a good overview of all my sources. | 1 | 2 | 3 | 4 | 5 | Stron","picked":4,"t":"2026-12-14T13:36:55.048Z"}
+{"ev":"scale","q":"It was easy to go deeper into one source. | 1 | 2 | 3 | 4 | 5 | Strongly disagre","picked":4,"t":"2026-12-14T13:36:58.639Z"}
+{"ev":"open","q":"What, if anything, was confusing or missing on this page? | Omitir | C","t":"2026-12-14T13:37:02.853Z"}
+{"ev":"task","text":"Get a quick picture of what's new across your sources. Then open the full list of recent articles from The New York Times and open its second-most-recent articl","resumed":false,"t":"2026-12-14T13:37:05.840Z"}
+{"ev":"click-covered","kind":"btn","arg":"/See all from The New York Times/","x":1131.636692346538,"y":501.2088445218563,"t":"2026-12-14T13:37:10.809Z"}
+{"ev":"site-step","label":"Get a quick picture of what's new across your sour","kind":"btn","arg":"/See all from The New York Times/","ok":true,"t":"2026-12-14T13:37:11.931Z"}
+{"ev":"site-step","label":"Get a quick picture of what's new across your sour","kind":"link2","arg":"/Hospitals face/","ok":false,"t":"2026-12-14T13:37:13.655Z"}
+{"ev":"ERROR","msg":"site step not found: link2 /Hospitals face/","t":"2026-12-14T13:37:13.656Z"}

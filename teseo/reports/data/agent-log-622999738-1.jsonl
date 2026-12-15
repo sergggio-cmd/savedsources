@@ -1,0 +1,43 @@
+{"ev":"study-start","t":"2026-12-14T13:30:10.967Z"}
+{"ev":"info","text":"Piensa en voz alta mientras avanzas | Algunos consejos | Comienza leyendo las in","t":"2026-12-14T13:30:11.034Z"}
+{"ev":"choice","q":"Which of the following best describes your current employment status? | Employed","picked":"Employed full-time","t":"2026-12-14T13:30:14.640Z"}
+{"ev":"choice","q":"Which of these have you done as part of your work? (Select all that apply) | Mon","picked":"Researched a company, industry, person or topic using news sources + Monitored specific publications or sources on a regular basis","t":"2026-12-14T
+{"ev":"choice","q":"Which of these tools have you used for work in the past 3 months? (Select all th","picked":"Factiva + Bloomberg Terminal","t":"2026-12-14T13:30:23.364Z"}
+{"ev":"choice","q":"Which best describes your main job function? | Research, library or information ","picked":"Market or competitive intelligence","t":"2026-12-14T13:30:26.966Z"}
+{"ev":"choice","q":"How often do you check news from specific publications or sources you follow for","picked":"Several times a day","t":"2026-12-14T13:30:30.570Z"}
+{"ev":"choice","q":"When you start your workday, how do you usually catch up on news from the source","picked":"A homepage or dashboard in a research tool + Email newsletters","t":"2026-12-14T13:30:34.924Z"}
+{"ev":"scale","q":"How important is it for you to see your go-to sources in a particular order? | 1","picked":4,"t":"2026-12-14T13:30:38.525Z"}
+{"ev":"info","text":"Your My Saved Sources panel | Imagine this is the homepage of a news research to","t":"2026-12-14T13:30:41.366Z"}
+{"ev":"task","text":"You follow The New York Times, but it isn't shown at first. Find its latest headline and open it. | Por favor, comparte tus pensamientos en voz alta mientras re","resumed":false,"t":"2026-12-14T13:30:44.322Z"}
+{"ev":"site-step","label":"You follow The New York Times, but it isn't shown ","kind":"btn","arg":"/more saved sources|all saved sources/i","ok":true,"t":"2026-12-14T13:30:49.415Z"}
+{"ev":"site-step","label":"You follow The New York Times, but it isn't shown ","kind":"item","arg":"/The New York Times/","ok":true,"t":"2026-12-14T13:30:51.910Z"}
+{"ev":"site-step","label":"You follow The New York Times, but it isn't shown ","kind":"link","arg":"/Senate leaders/","ok":true,"t":"2026-12-14T13:30:54.384Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/article/nyt/senate-leaders-reach-tentative-deal-on-spending-bill-to-avert-a-shutdown/","t":"2026-12-14T13:30:56.097Z"}
+{"ev":"task-finished","t":"2026-12-14T13:31:01.949Z"}
+{"ev":"task","text":"You want to see more recent headlines from Reuters than the panel shows right now. Go to where you'd expect to find them. | Por favor, comparte tus pensamientos","resumed":false,"t":"2026-12-14T13:31:02.119Z"}
+{"ev":"site-step","label":"You want to see more recent headlines from Reuters","kind":"btn","arg":"/View more from Reuters/","ok":true,"t":"2026-12-14T13:31:07.204Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/source/reuters/","t":"2026-12-14T13:31:08.916Z"}
+{"ev":"task-finished","t":"2026-12-14T13:31:14.765Z"}
+{"ev":"scale","q":"Overall, how easy or difficult were these two tasks with this version? | 1 | 2 |","picked":4,"t":"2026-12-14T13:31:15.580Z"}
+{"ev":"scale","q":"It was easy to scan the headlines from my sources. | 1 | 2 | 3 | 4 | 5 | Strongl","picked":4,"t":"2026-12-14T13:31:19.168Z"}
+{"ev":"scale","q":"It was easy to move between my sources. | 1 | 2 | 3 | 4 | 5 | Strongly disagree ","picked":4,"t":"2026-12-14T13:31:22.746Z"}
+{"ev":"open","q":"What, if anything, was confusing or missing in this version? | Omitir ","t":"2026-12-14T13:31:26.942Z"}
+{"ev":"task","text":"You follow The Wall Street Journal, but it isn't shown at first. Find its latest headline and open it. | Por favor, comparte tus pensamientos en voz alta mientr","resumed":false,"t":"2026-12-14T13:31:29.864Z"}
+{"ev":"site-step","label":"You follow The Wall Street Journal, but it isn't s","kind":"btn","arg":"/more saved sources|all saved sources/i","ok":true,"t":"2026-12-14T13:31:35.382Z"}
+{"ev":"site-step","label":"You follow The Wall Street Journal, but it isn't s","kind":"item","arg":"/The Wall Street Journal/","ok":true,"t":"2026-12-14T13:31:37.865Z"}
+{"ev":"site-step","label":"You follow The Wall Street Journal, but it isn't s","kind":"link","arg":"/Central banks/","ok":true,"t":"2026-12-14T13:31:40.617Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/article/wsj/central-banks-signal-slower-pace-of-rate-cuts-as-inflation-proves-sticky/","t":"2026-12-14T13:31:42.337Z"}
+{"ev":"task-finished","t":"2026-12-14T13:31:48.213Z"}
+{"ev":"task","text":"You want to see more recent headlines from The Associated Press than the panel shows right now. Go to where you'd expect to find them. | Por favor, comparte tus","resumed":false,"t":"2026-12-14T13:31:48.385Z"}
+{"ev":"site-step","label":"You want to see more recent headlines from The Ass","kind":"radio","arg":"/The Associated Press/","ok":true,"t":"2026-12-14T13:31:53.509Z"}
+{"ev":"site-step","label":"You want to see more recent headlines from The Ass","kind":"btn","arg":"/View more from The Associated Press/","ok":true,"t":"2026-12-14T13:31:56.104Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/source/ap/","t":"2026-12-14T13:31:57.817Z"}
+{"ev":"task-finished","t":"2026-12-14T13:32:03.677Z"}
+{"ev":"scale","q":"Overall, how easy or difficult were these two tasks with this version? | 1 | 2 |","picked":4,"t":"2026-12-14T13:32:04.505Z"}
+{"ev":"scale","q":"It was easy to scan the headlines from my sources. | 1 | 2 | 3 | 4 | 5 | Strongl","picked":4,"t":"2026-12-14T13:32:08.117Z"}
+{"ev":"scale","q":"It was easy to move between my sources. | 1 | 2 | 3 | 4 | 5 | Strongly disagree ","picked":4,"t":"2026-12-14T13:32:11.710Z"}
+{"ev":"open","q":"What, if anything, was confusing or missing in this version? | Omitir ","t":"2026-12-14T13:32:15.917Z"}
+{"ev":"task","text":"You follow The Financial Times, but it isn't shown at first. Find its latest headline and open it. | Por favor, comparte tus pensamientos en voz alta mientras r","resumed":false,"t":"2026-12-14T13:32:18.917Z"}
+{"ev":"site-step","label":"You follow The Financial Times, but it isn't shown","kind":"btn","arg":"/more saved sources|all saved sources/i","ok":true,"t":"2026-12-14T13:32:24.108Z"}
+{"ev":"site-step","label":"You follow The Financial Times, but it isn't shown","kind":"item","arg":"/The Financial Times/","ok":false,"t":"2026-12-14T13:32:25.830Z"}
+{"ev":"ERROR","msg":"site step not found: item /The Financial Times/","t":"2026-12-14T13:32:25.831Z"}

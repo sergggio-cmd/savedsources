@@ -1,0 +1,170 @@
+{
+ "sessionId": "cmxnb74z0004e07s4qsazzz88",
+ "participantId": "622999738",
+ "sessionNumber": 3,
+ "startedAt": "2026-12-14T13:30:05.874Z",
+ "completedAt": "2026-12-14T13:38:27.295Z",
+ "durationMs": 501421,
+ "sourceUrl": "https://app.maze.co/projects/612098133/mazes/622886654/results?tab=participants&sessionId=cmxnb74z0004e07s4qsazzz88",
+ "tasks": [
+  {
+   "ref": "__12__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/article/nyt/senate-leaders-reach-tentative-deal-on-spending-bill-to-avert-a-shutdown/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 3,
+   "misclickCount": 2,
+   "durationMs": 13490
+  },
+  {
+   "ref": "__13__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/source/reuters/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 1,
+   "misclickCount": 0,
+   "durationMs": 8550
+  },
+  {
+   "ref": "__18__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/article/ft/consumer-sentiment-improves-for-a-third-straight-month/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 3,
+   "misclickCount": 2,
+   "durationMs": 50450
+  },
+  {
+   "ref": "__19__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/source/economist/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 1,
+   "misclickCount": 0,
+   "durationMs": 8770
+  },
+  {
+   "ref": "__24__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/article/wsj/central-banks-signal-slower-pace-of-rate-cuts-as-inflation-proves-sticky/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 3,
+   "misclickCount": 2,
+   "durationMs": 14220
+  },
+  {
+   "ref": "__25__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/source/ap/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 2,
+   "misclickCount": 1,
+   "durationMs": 11240
+  },
+  {
+   "ref": "__36__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/order-saved/bloomberg/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 7,
+   "misclickCount": 6,
+   "durationMs": 23910
+  },
+  {
+   "ref": "__40__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/order-saved/bloomberg/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 4,
+   "misclickCount": 3,
+   "durationMs": 15630
+  },
+  {
+   "ref": "__48__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/article/reuters/apex-semiconductor-posts-record-quarterly-earnings-as-data-center-demand-surges/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 1,
+   "misclickCount": 0,
+   "durationMs": 8690
+  },
+  {
+   "ref": "__50__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/article/reuters/apex-semiconductor-posts-record-quarterly-earnings-as-data-center-demand-surges/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 1,
+   "misclickCount": 0,
+   "durationMs": 8450
+  },
+  {
+   "ref": "__56__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/source/guardian/",
+    "https://sergioentrena.github.io/saved-sources/article/guardian/uk-ministers-weigh-energy-bill-relief-this-winter/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 2,
+   "misclickCount": 0,
+   "durationMs": 11270
+  },
+  {
+   "ref": "__61__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/article/le-monde/french-industry-orders-rebound-after-three-months-of-decline/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 2,
+   "misclickCount": 1,
+   "durationMs": 11070
+  },
+  {
+   "ref": "__66__",
+   "path": [
+    "https://sergioentrena.github.io/saved-sources/",
+    "https://sergioentrena.github.io/saved-sources/source/nyt/",
+    "https://sergioentrena.github.io/saved-sources/article/nyt/hospitals-face-a-new-wave-of-staffing-shortages-this-winter/"
+   ],
+   "pathCategory": "DIRECT_SUCCESS",
+   "clickCount": 2,
+   "misclickCount": 0,
+   "durationMs": 43970
+  }
+ ],
+ "answers": {
+  "screener": {
+   "Employment": "Employed full-time",
+   "Tasks": "Monitored specific publications or sources on a regular basis; Researched a company, industry, person or topic using news sources",
+   "Tools": "Bloomberg Terminal; Factiva",
+   "Job": "Market or competitive intelligence",
+   "Frequency": "Several times a day"
+  },
+  "scaleValue": 4,
+  "versionPreference": "Version B",
+  "reorderMethod": "Up and down arrows",
+  "defaultDensity": "I'd want to be able to switch",
+  "preferredPage": "Page 2"
+ }
+}

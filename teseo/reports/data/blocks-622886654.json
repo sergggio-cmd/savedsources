@@ -1,0 +1,290 @@
+{
+ "studyId": "622886654",
+ "name": "Save Sources QA Test",
+ "blocks": {
+  "__1__": {
+   "type": "welcome_screen",
+   "title": "Thanks for joining!"
+  },
+  "__7__": {
+   "type": "screener",
+   "title": "A few quick questions before we begin"
+  },
+  "__8__": {
+   "type": "multiple_choice",
+   "title": "When you start your workday, how do you usually catch up on news from the sources you follow? (Select all that apply)"
+  },
+  "__9__": {
+   "type": "opinion_scale",
+   "title": "How important is it for you to see your go-to sources in a particular order?"
+  },
+  "__10__": {
+   "type": "context_screen",
+   "title": "Your My Saved Sources panel"
+  },
+  "__11__": {
+   "type": "variant_comparison",
+   "title": "My Saved Sources – Layout Comparison"
+  },
+  "__12__": {
+   "type": "website_test",
+   "title": "You follow The New York Times, but it isn't shown at first. Find its latest headline and open it."
+  },
+  "__13__": {
+   "type": "website_test",
+   "title": "You want to see more recent headlines from Reuters than the panel shows right now. Go to where you'd expect to find them."
+  },
+  "__14__": {
+   "type": "opinion_scale",
+   "title": "Overall, how easy or difficult were these two tasks with this version?"
+  },
+  "__15__": {
+   "type": "opinion_scale",
+   "title": "It was easy to scan the headlines from my sources."
+  },
+  "__16__": {
+   "type": "opinion_scale",
+   "title": "It was easy to move between my sources."
+  },
+  "__17__": {
+   "type": "open_question",
+   "title": "What, if anything, was confusing or missing in this version?"
+  },
+  "__18__": {
+   "type": "website_test",
+   "title": "You follow The Financial Times, but it isn't shown at first. Find its latest headline and open it."
+  },
+  "__19__": {
+   "type": "website_test",
+   "title": "You want to see more recent headlines from The Economist than the panel shows right now. Go to where you'd expect to find them."
+  },
+  "__20__": {
+   "type": "opinion_scale",
+   "title": "Overall, how easy or difficult were these two tasks with this version?"
+  },
+  "__21__": {
+   "type": "opinion_scale",
+   "title": "It was easy to scan the headlines from my sources."
+  },
+  "__22__": {
+   "type": "opinion_scale",
+   "title": "It was easy to move between my sources."
+  },
+  "__23__": {
+   "type": "open_question",
+   "title": "What, if anything, was confusing or missing in this version?"
+  },
+  "__24__": {
+   "type": "website_test",
+   "title": "You follow The Wall Street Journal, but it isn't shown at first. Find its latest headline and open it."
+  },
+  "__25__": {
+   "type": "website_test",
+   "title": "You want to see more recent headlines from The Associated Press than the panel shows right now. Go to where you'd expect to find them."
+  },
+  "__26__": {
+   "type": "opinion_scale",
+   "title": "Overall, how easy or difficult were these two tasks with this version?"
+  },
+  "__27__": {
+   "type": "opinion_scale",
+   "title": "It was easy to scan the headlines from my sources."
+  },
+  "__28__": {
+   "type": "opinion_scale",
+   "title": "It was easy to move between my sources."
+  },
+  "__29__": {
+   "type": "open_question",
+   "title": "What, if anything, was confusing or missing in this version?"
+  },
+  "__30__": {
+   "type": "multiple_choice",
+   "title": "Which version made it easiest to scan your sources' headlines?"
+  },
+  "__31__": {
+   "type": "multiple_choice",
+   "title": "Which version made it easiest to find and switch between sources?"
+  },
+  "__32__": {
+   "type": "multiple_choice",
+   "title": "Overall, which version would you prefer on your homepage?"
+  },
+  "__33__": {
+   "type": "open_question",
+   "title": "What made you choose that version? What would make it even better?"
+  },
+  "__34__": {
+   "type": "context_screen",
+   "title": "Changing the order of your sources"
+  },
+  "__35__": {
+   "type": "variant_comparison",
+   "title": "Reordering Sources – Method Comparison"
+  },
+  "__36__": {
+   "type": "website_test",
+   "title": "Starting from the My Saved Sources panel on your homepage, move Bloomberg to the top of your sources, then save your change."
+  },
+  "__37__": {
+   "type": "opinion_scale",
+   "title": "How easy or difficult was it to reorder your sources this way?"
+  },
+  "__38__": {
+   "type": "opinion_scale",
+   "title": "I felt in control of where my source ended up."
+  },
+  "__39__": {
+   "type": "open_question",
+   "title": "What, if anything, was confusing or missing with this way of reordering?"
+  },
+  "__40__": {
+   "type": "website_test",
+   "title": "Starting from the My Saved Sources panel on your homepage, move Bloomberg to the top of your sources, then save your change."
+  },
+  "__41__": {
+   "type": "opinion_scale",
+   "title": "How easy or difficult was it to reorder your sources this way?"
+  },
+  "__42__": {
+   "type": "opinion_scale",
+   "title": "I felt in control of where my source ended up."
+  },
+  "__43__": {
+   "type": "open_question",
+   "title": "What, if anything, was confusing or missing with this way of reordering?"
+  },
+  "__44__": {
+   "type": "multiple_choice",
+   "title": "Which way of reordering felt more natural to you?"
+  },
+  "__45__": {
+   "type": "open_question",
+   "title": "Why? Can you think of a situation where you'd want the other way?"
+  },
+  "__46__": {
+   "type": "context_screen",
+   "title": "How much detail per headline"
+  },
+  "__47__": {
+   "type": "variant_comparison",
+   "title": "Headline Density – More Content vs Compact"
+  },
+  "__48__": {
+   "type": "website_test",
+   "title": "Look through your sources and find a recent article about a semiconductor company's quarterly earnings. When you find the one you'd want to read, open it."
+  },
+  "__49__": {
+   "type": "opinion_scale",
+   "title": "How easy or difficult was it to decide which article to open with this version?"
+  },
+  "__50__": {
+   "type": "website_test",
+   "title": "Look through your sources and find a recent article about a semiconductor company's quarterly earnings. When you find the one you'd want to read, open it."
+  },
+  "__51__": {
+   "type": "opinion_scale",
+   "title": "How easy or difficult was it to decide which article to open with this version?"
+  },
+  "__52__": {
+   "type": "multiple_choice",
+   "title": "Which version would you rather have as the default?"
+  },
+  "__53__": {
+   "type": "open_question",
+   "title": "What helped you most in deciding whether to open an article? Was anything missing?"
+  },
+  "__54__": {
+   "type": "context_screen",
+   "title": "The full My Saved Sources page"
+  },
+  "__55__": {
+   "type": "variant_comparison",
+   "title": "Landing Page Comparison"
+  },
+  "__56__": {
+   "type": "website_test",
+   "title": "Get a quick picture of what's new across your sources. Then open the full list of recent articles from The Guardian and open its second-most-recent article."
+  },
+  "__57__": {
+   "type": "opinion_scale",
+   "title": "Overall, how easy or difficult was that task with this page?"
+  },
+  "__58__": {
+   "type": "opinion_scale",
+   "title": "This page gave me a good overview of all my sources."
+  },
+  "__59__": {
+   "type": "opinion_scale",
+   "title": "It was easy to go deeper into one source."
+  },
+  "__60__": {
+   "type": "open_question",
+   "title": "What, if anything, was confusing or missing on this page?"
+  },
+  "__61__": {
+   "type": "website_test",
+   "title": "Get a quick picture of what's new across your sources. Then open the full list of recent articles from Le Monde and open its second-most-recent article."
+  },
+  "__62__": {
+   "type": "opinion_scale",
+   "title": "Overall, how easy or difficult was that task with this page?"
+  },
+  "__63__": {
+   "type": "opinion_scale",
+   "title": "This page gave me a good overview of all my sources."
+  },
+  "__64__": {
+   "type": "opinion_scale",
+   "title": "It was easy to go deeper into one source."
+  },
+  "__65__": {
+   "type": "open_question",
+   "title": "What, if anything, was confusing or missing on this page?"
+  },
+  "__66__": {
+   "type": "website_test",
+   "title": "Get a quick picture of what's new across your sources. Then open the full list of recent articles from The New York Times and open its second-most-recent article."
+  },
+  "__67__": {
+   "type": "opinion_scale",
+   "title": "Overall, how easy or difficult was that task with this page?"
+  },
+  "__68__": {
+   "type": "opinion_scale",
+   "title": "This page gave me a good overview of all my sources."
+  },
+  "__69__": {
+   "type": "opinion_scale",
+   "title": "It was easy to go deeper into one source."
+  },
+  "__70__": {
+   "type": "open_question",
+   "title": "What, if anything, was confusing or missing on this page?"
+  },
+  "__71__": {
+   "type": "multiple_choice",
+   "title": "Overall, which page would you prefer to use?"
+  },
+  "__72__": {
+   "type": "open_question",
+   "title": "Why that one? What would make it even better?"
+  },
+  "__73__": {
+   "type": "opinion_scale",
+   "title": "If your research tool had a My Saved Sources panel like this on its homepage, how likely would you be to use it?"
+  },
+  "__74__": {
+   "type": "open_question",
+   "title": "What makes you say that?"
+  },
+  "__75__": {
+   "type": "open_question",
+   "title": "Is there anything else you'd want this feature to do for the sources you follow?"
+  },
+  "__76__": {
+   "type": "thank_you_screen",
+   "title": "Thank you!"
+  }
+ }
+}

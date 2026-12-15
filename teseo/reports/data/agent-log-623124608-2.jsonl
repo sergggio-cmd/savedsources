@@ -1,0 +1,17 @@
+{"ev":"task","text":"Get a quick picture of what's new across your sources. Then open the full list of recent articles from Le Monde and open its second-most-recent article. | Abre ","resumed":true,"t":"2026-12-14T17:24:43.317Z"}
+{"ev":"site-step","label":"Get a quick picture of what's new across your sour","kind":"btn","arg":"/View more from Le Monde/","ok":true,"t":"2026-12-14T17:24:44.938Z"}
+{"ev":"site-step","label":"Get a quick picture of what's new across your sour","kind":"link2","arg":"/French industry orders/","ok":true,"t":"2026-12-14T17:24:47.764Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/article/le-monde/french-industry-orders-rebound-after-three-months-of-decline/","t":"2026-12-14T17:24:49.478Z"}
+{"ev":"task-finished","t":"2026-12-14T17:24:55.291Z"}
+{"ev":"scale","q":"Overall, how easy or difficult was that task with this page? | 1 | 2 | 3 | 4 | 5","picked":4,"t":"2026-12-14T17:24:56.096Z"}
+{"ev":"scale","q":"This page gave me a good overview of all my sources. | 1 | 2 | 3 | 4 | 5 | Stron","picked":4,"t":"2026-12-14T17:24:59.686Z"}
+{"ev":"scale","q":"It was easy to go deeper into one source. | 1 | 2 | 3 | 4 | 5 | Strongly disagre","picked":4,"t":"2026-12-14T17:25:03.275Z"}
+{"ev":"open","q":"What, if anything, was confusing or missing on this page? | Omitir | C","t":"2026-12-14T17:25:07.463Z"}
+{"ev":"choice","q":"Overall, which page would you prefer to use? | Page 1 | Page 2 | Page 3 | No pre","picked":"Page 2","t":"2026-12-14T17:25:11.035Z"}
+{"ev":"open","q":"Why that one? What would make it even better? | Continuar","t":"2026-12-14T17:25:15.228Z"}
+{"ev":"scale","q":"If your research tool had a My Saved Sources panel like this on its homepage, ho","picked":4,"t":"2026-12-14T17:25:18.805Z"}
+{"ev":"open","q":"What makes you say that? | Continuar","t":"2026-12-14T17:25:22.991Z"}
+{"ev":"open","q":"Is there anything else you'd want this feature to do for the sources y","t":"2026-12-14T17:25:27.162Z"}
+{"ev":"info","text":"Subiendo tu sesión | La grabación se ha detenido y se está subiendo. Mantén esta","t":"2026-12-14T17:25:30.002Z"}
+{"ev":"no-next-button","q":"Subiendo tu sesión | La grabación se ha detenido y se está subiendo. Mantén esta","t":"2026-12-14T17:25:30.505Z"}
+{"ev":"END","text":"Thank you! | Your feedback goes straight to the design team. You can close this window now.","t":"2026-12-14T17:25:32.106Z"}

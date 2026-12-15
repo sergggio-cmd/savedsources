@@ -1,0 +1,25 @@
+{
+  "name": "djp-prototype-kit",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/prerender.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@newscorp-djcs/gms-react": "^0.1.9",
+    "@newscorp-djcs/index-article": "^3.24.0",
+    "@newscorp-djcs/index-comp-djplus-container": "^6.10.0",
+    "@newscorp-djcs/index-ds-core": "^1.53.1",
+    "@newscorp-djcs/index-ds-grid": "^3.2.0",
+    "@phosphor-icons/react": "^2.1.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.1.2",
+    "vite": "^8.3.3"
+  }
+}

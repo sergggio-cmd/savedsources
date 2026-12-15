@@ -1,0 +1,18 @@
+{"ev":"task","text":"Get a quick picture of what's new across your sources. Then open the full list of recent articles from The New York Times and open its second-most-recent articl","resumed":true,"t":"2026-12-14T13:37:42.553Z"}
+{"ev":"click-covered-scrolling","kind":"btn","arg":"/See all from The New York Times/","attempt":0,"t":"2026-12-14T13:37:42.580Z"}
+{"ev":"site-step","label":"Get a quick picture of what's new across your sour","kind":"btn","arg":"/See all from The New York Times/","ok":true,"t":"2026-12-14T13:37:44.042Z"}
+{"ev":"site-step","label":"Get a quick picture of what's new across your sour","kind":"link2","arg":"/Hospitals face/","ok":true,"t":"2026-12-14T13:37:46.779Z"}
+{"ev":"site-url-after","url":"https://sergioentrena.github.io/saved-sources/article/nyt/hospitals-face-a-new-wave-of-staffing-shortages-this-winter/","t":"2026-12-14T13:37:48.494Z"}
+{"ev":"task-finished","t":"2026-12-14T13:37:54.349Z"}
+{"ev":"scale","q":"Overall, how easy or difficult was that task with this page? | 1 | 2 | 3 | 4 | 5","picked":4,"t":"2026-12-14T13:37:55.179Z"}
+{"ev":"scale","q":"This page gave me a good overview of all my sources. | 1 | 2 | 3 | 4 | 5 | Stron","picked":4,"t":"2026-12-14T13:37:58.782Z"}
+{"ev":"scale","q":"It was easy to go deeper into one source. | 1 | 2 | 3 | 4 | 5 | Strongly disagre","picked":4,"t":"2026-12-14T13:38:02.383Z"}
+{"ev":"open","q":"What, if anything, was confusing or missing on this page? | Omitir | C","t":"2026-12-14T13:38:06.578Z"}
+{"ev":"choice","q":"Overall, which page would you prefer to use? | Page 1 | Page 2 | Page 3 | No pre","picked":"Page 2","t":"2026-12-14T13:38:10.181Z"}
+{"ev":"open","q":"Why that one? What would make it even better? | Continuar","t":"2026-12-14T13:38:14.383Z"}
+{"ev":"scale","q":"If your research tool had a My Saved Sources panel like this on its homepage, ho","picked":4,"t":"2026-12-14T13:38:17.984Z"}
+{"ev":"open","q":"What makes you say that? | Continuar","t":"2026-12-14T13:38:22.187Z"}
+{"ev":"open","q":"Is there anything else you'd want this feature to do for the sources y","t":"2026-12-14T13:38:26.397Z"}
+{"ev":"info","text":"Subiendo tu sesión | La grabación se ha detenido y se está subiendo. Mantén esta","t":"2026-12-14T13:38:29.273Z"}
+{"ev":"no-next-button","q":"Subiendo tu sesión | La grabación se ha detenido y se está subiendo. Mantén esta","t":"2026-12-14T13:38:29.775Z"}
+{"ev":"END","text":"Thank you! | Your feedback goes straight to the design team. You can close this window now.","t":"2026-12-14T13:38:31.471Z"}
